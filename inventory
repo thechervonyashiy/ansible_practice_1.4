@@ -1,0 +1,6 @@
+[netology_servers]
+vm-1 ansible_host=127.0.0.1 ansible_port=2221
+vm-2 ansible_host=127.0.0.1 ansible_port=2222
+
+[netology_servers:vars]
+ansible_user=ansible
